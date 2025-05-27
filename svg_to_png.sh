@@ -26,6 +26,4 @@ for SVG in "$@"; do
         mkdir -p "$ICON_DIR"
         svg2png -w "$SIZE" -h "$SIZE" "$SVG" "${ICON_DIR}/$BASE.png"
     done
-
-    iconutil -c icns "$ICONSET_DIR"
 done
