@@ -17,7 +17,6 @@ RESOLUTIONS=(
 
 for SVG in "$@"; do
     BASE=$(basename "$SVG" | sed 's/\.[^\.]*$//' | tr '[:upper:]' '[:lower:]')
-    mkdir -p "$ICONSET_DIR"
     for RES in "${RESOLUTIONS[@]}"; do
         SIZE=$(echo "$RES" | cut -d, -f1)
         LABEL=$(echo "$RES" | cut -d, -f2)
